@@ -246,7 +246,7 @@ function validBackup(data) {
   const ids = new Set(data.exercises.map(x=>x?.id));
   if (ids.size!==data.exercises.length || !data.exercises.every(x=>x && typeof x.id==='string' && typeof x.name==='string' &&
     typeof x.instructions==='string' && typeof x.archived==='boolean' && groups.includes(x.group) && typeof x.photo==='string' &&
-    (!x.photo || /^images\/[\w.-]+\.jpg$/.test(x.photo) || /^data:image\/jpeg;base64,[A-Za-z0-9+/=]+$/.test(x.photo)))) return false;
+    (!x.photo || /^(?:images\/)?[\w.-]+\.jpg$/.test(x.photo) || /^data:image\/jpeg;base64,[A-Za-z0-9+/=]+$/.test(x.photo)))) return false;
   const validSets = items => Array.isArray(items) && items.every(x=>x && ids.has(x.id) && Array.isArray(x.sets) &&
     x.sets.every(set=>set && numberOrNull(set.reps,1,9999) && numberOrNull(set.kg,0,9999) && numberOrNull(set.seconds,1,86400)));
   const validDate = x => Number.isFinite(x) && x>0 && x<=8640000000000000;

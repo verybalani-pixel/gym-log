@@ -1,18 +1,18 @@
 const prefix = 'gym-log-shell-';
-const cacheName = prefix+'v1';
+const cacheName = prefix+'v2';
 const files = ['./','./index.html','./style.css','./exercises.js','./app.js','./manifest.webmanifest','./icon-192.png','./icon-512.png',
-  './images/Barbell_Bench_Press_-_Medium_Grip.jpg',
-  './images/Barbell_Squat.jpg',
-  './images/Bent_Over_Barbell_Row.jpg',
-  './images/Crunches.jpg',
-  './images/Dumbbell_Bicep_Curl.jpg',
-  './images/Dumbbell_Lunges.jpg',
-  './images/Dumbbell_Shoulder_Press.jpg',
-  './images/Plank.jpg',
-  './images/Pushups.jpg',
-  './images/Side_Lateral_Raise.jpg',
-  './images/Triceps_Pushdown.jpg',
-  './images/Wide-Grip_Lat_Pulldown.jpg',
+  './Barbell_Bench_Press_-_Medium_Grip.jpg',
+  './Barbell_Squat.jpg',
+  './Bent_Over_Barbell_Row.jpg',
+  './Crunches.jpg',
+  './Dumbbell_Bicep_Curl.jpg',
+  './Dumbbell_Lunges.jpg',
+  './Dumbbell_Shoulder_Press.jpg',
+  './Plank.jpg',
+  './Pushups.jpg',
+  './Side_Lateral_Raise.jpg',
+  './Triceps_Pushdown.jpg',
+  './Wide-Grip_Lat_Pulldown.jpg',
 ];
 
 self.addEventListener('install', event => {
